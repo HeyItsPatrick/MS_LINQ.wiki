@@ -12,7 +12,7 @@ all(@predicate)
 |predicate|`function(element: any): boolean`|Required; a function to test each element for a condition. Note that no explicit value in a passed function will equate to returning `null`. While this may not be the expected behavior if the return statement is forgotten on accident, it will not break the functionality of the function, as `null` is considered falsy.|
 
 ## Returns
-`true (1)` if all elements in the list satisfy the condition in the predicate; otherwise, `false (0)`.
+`true (1)` if all elements in the list satisfy the condition in the predicate or the source list is empty; otherwise, `false (0)`.
 
 ## Exceptions
 - `predicate` is not a function reference
