@@ -17,6 +17,7 @@ aggregate(@func, seed, @result_selector)
 
 ## Returns
 `Any`
+If the source list is empty, it will return the transformed (if `result_selector` provided) `seed` value
 
 ## Exceptions
 - `func` is not a function reference
