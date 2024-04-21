@@ -3,20 +3,17 @@ Applies an accumulator function over the list, returning the result. This method
 
 ## Prototypes
 ```lua
-aggregate(func, seed, result_selector)
+aggregate(@func)
+aggregate(@func, seed)
+aggregate(@func, seed, @result_selector)
 ```
-<table>
-  <tr><td>aggregate(function(any, any))</td></tr>
-  <tr><td>aggregate(function(any, any), any)</td></tr>
-  <tr><td>aggregate(function(any, any), any, function(any))</td></tr>
-</table>
 
 ## Parameters
 |Parameter|Expected Type|Details|
 |:-|:-:|:-|
 |func|`function(accumulator: any, element: any): any`|Required; the accumulator function to be invoked on each element. Expected to take two parameters for the accumulated value and list element, respectively.|
-|seed|`any`|Optional; the initial accumulator value.|
-|result_selector|`function(value: any): any`|Optional; a function to transform the final accumulator value into a desired result value.|
+|seed|`any`|Optional; the initial accumulator value. Initial value will be `null` if no value is passed.|
+|result_selector|`function(value: any): any`|Optional; a function to transform the final accumulator value into a desired result value. No transformation is applied if this parameter is null.|
 
 ## Returns
 `Any`
