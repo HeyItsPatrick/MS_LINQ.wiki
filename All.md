@@ -3,7 +3,7 @@ Determines whether all elements in the list satisfy a condition
 
 ## Prototypes
 ```lua
-all(predicate)
+all(@predicate)
 ```
 
 ## Parameters
