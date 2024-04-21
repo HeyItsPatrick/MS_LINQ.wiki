@@ -11,15 +11,14 @@ I play a pc game called [Grey Hack](https://store.steampowered.com/app/605230/Gr
 ### How to read these documents
 I've tried to model them after the Microsoft programming documentation, so it follows a similar structure.
 > [!NOTE]
-> Whenever there is a function reference as a parameter in either the Prototypes or Parameters sections, it is described in terms of its expected structure. For prototypes, it is in the form of `function<arg_type, arg_type, (...)>: return_type`. In the parameters table I try to be more expressive, so the form may sometimes include argument names, which would look like `function<arg_name: arg_type, (...)>: return_type`.
+> In the parameters table I try to be more expressive about the parameter data type, so function references are given a particular format, to express the required structure of the passed function. The format is `function(arg_name: arg_type, arg_name: arg_type, (...) ): return_type`. Argument names here are only provided for additional clarity, and listed data types are suggested, as I cannot reasonably enforce them in many cases.
 
 - **Definition & Remarks**
 
     A description of the function and any other details about it to take note of.
 - **Prototypes**
 
-    A generalized look at the function call. This contains a first line of the function call with the parameter names, followed by a table of all the valid combinations of parameters and types.
-
+    A generalized look at the function call. This contains a list of what most possible function calls could look like.
 - **Parameters**
 
     Explanation of the data passed to the function
@@ -34,7 +33,7 @@ I've tried to model them after the Microsoft programming documentation, so it fo
     General example code of use cases for the function, with some Grey Hack-specific ones mixed in here and there.
 - **Source**
 
-    This whole project is open source! If you only need one function and don't want to import the whole file, then simply copy the contents of this section.
+    If you only need one function and don't want to import the whole file, then simply copy the contents of this section.
 
 > [!WARNING]
 > Whenever you pass in a function reference, there's only so much I can do to validate anything about it. I try to express what expected parameters would look like for these passed functions, but I cannot reasonably validate or enforce either return types or argument types. So, just know that edge cases and unexpected implementations will likely lead to unexpected, and possibly unwanted, results.
