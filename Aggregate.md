@@ -61,7 +61,7 @@ print(func_list.aggregate(@f, "").trim())
 ```
 
 ## Source
-```js
+```lua
 list.aggregate = function(func = null, seed = null, result_selector = null)
   if typeof(@func) != "function" then
     print("LINQ error: Invalid argument, `func` must be a function reference")
