@@ -5,10 +5,6 @@ Determines whether all elements in the list satisfy a condition
 ```lua
 all(predicate)
 ```
-<table>
-  <tr><td>all()</td></tr>
-  <tr><td>all(function&lt;any&gt;)</td></tr>
-</table>
 
 ## Parameters
 |Parameter|Expected Type|Details|
