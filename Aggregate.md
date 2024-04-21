@@ -43,6 +43,13 @@ end function
 sentence = "the quick brown fox jumps over the lazy dog"
 print("The reversed input sentence: " + sentence.split(" ").aggregate(@f3))
 ```
+```
+The longest name is passionfruit
+The longest name with an initial comparison to 'banana' is passionfruit
+The longest name, made uppercase, is PASSIONFRUIT
+All fruit name lengths added together, plus 10: 43
+dog lazy the over jumps fox brown quick the
+```
 I've also included a slightly more advanced example which uses Aggregate to call a list of functions and display their output.
 ```lua
 f = function(acc, el)
