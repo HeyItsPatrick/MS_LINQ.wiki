@@ -23,8 +23,8 @@ This basic example tests if all elements are even.
 f = function(el)
   return (el % 2) == 0
 end function
-print("All the numbers are even? " + [2, 4, 6, 8].all(@f))
-print("All the numbers are even? " + [1, 2, 3, 4].all(@f))
+print([2, 4, 6, 8].all(@f))
+print([1, 2, 3, 4].all(@f))
 ```
 ```
 1
