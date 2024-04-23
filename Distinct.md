@@ -1,7 +1,7 @@
 ## Definition & Remarks
 Provides the distinct elements of a list.
 
-Other Set functions: [distinct by](Distinct-By), [except](Except), [except by](Except-By), [intersect](Intersect), [intersect by](Intersect-By), [union](Union), [union by](Union-By)
+Other Set functions: [distinct_by](Distinct-By), [except](Except), [except_by](Except-By), [intersect](Intersect), [intersect_by](Intersect-By), [union](Union), [union_by](Union-By)
 
 ## Prototypes
 ```lua
