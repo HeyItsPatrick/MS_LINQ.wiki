@@ -1,7 +1,7 @@
 ## Definition & Remarks
 Returns the distinct elements from the list according to the passed key selector function. 
 
-Other Set functions: [[distinct|Distinct]], [[except|Except]], [[except_by|Except_By]], [[intersect|Intersect]], [[intersect_by|Intersect_By]], [[union|Union]], [[union_by|Union_By]]
+Other Set functions: [distinct](Distinct), [except](Except), [except by](Except-By), [intersect](Intersect), [intersect by](Intersect-By), [union](Union), [union by](Union-By)
 
 ## Prototypes
 ```lua
@@ -13,7 +13,7 @@ distinct_by(@key_selector, @comparer)
 |Parameter|Expected Type|Details|
 |:-|:-:|:-|
 |key_selector|`function(element: any): any`|Required; function to extract the key for each element. Expects one parameter for a list element to transform.|
-|comparer|`function(a: any, b: any): number`|Optional; function used to compare elements in the source list to determine equality. Expects two parameters for the source list element key and the comparison element keyfrom the result list, respectively. For more information, see the wiki page about [[comparer functions|Comparer Functions]]|
+|comparer|`function(a: any, b: any): number`|Optional; function used to compare elements in the source list to determine equality. Expects two parameters for the source list element key and the comparison element keyfrom the result list, respectively. For more information, see the wiki page about [comparer functions](Comparer-Functions)|
 
 ## Returns
 `list` of `any` representing all unique values in the list
