@@ -10,7 +10,7 @@ any(@predicate)
 ## Parameters
 |Parameter|Expected Type|Details|
 |:-|:-:|:-|
-|predicate|`function(element: any): boolean`|Optional; a function to test each element for a condition. Expects one argument for the list element to which the condition is being applied. Note that no explicit return value in a passed function will equate to returning `null`. While this may not be the expected behavior if the return statement is forgotten on accident, it will not break the function since `null` is considered falsy.|
+|predicate|`function(element: any): boolean`|Optional; a function to test each element for a condition. Expects one parameter for the list element to which the condition is being applied. Note that no explicit return value in a passed function will equate to returning `null`. While this may not be the expected behavior if the return statement is forgotten on accident, it will not break the function since `null` is considered falsy.|
 
 ## Returns
 `true (1)` if the list is not empty or at least one element satisfies the condition in the predicate; otherwise, `false (0)`.
