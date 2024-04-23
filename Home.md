@@ -1,5 +1,5 @@
 # MS_LINQ
-MS_LINQ is a set of list class extension functions written in Miniscript, which attempt to largely replicate the features provided by C#'s LINQ library as faithfully as possible.
+MS_LINQ is a set of list class extension functions written in vanilla Miniscript, which attempt to largely replicate the features provided by C#'s LINQ library as faithfully as possible. This also means that all the extension functions will return copies of the source lists without mutating them.
 
 ### What is LINQ?
 Simply put, Language Integrated Query (LINQ) allows for developers to use an SQL-like syntax and flow to query lists, as opposed to databases.
