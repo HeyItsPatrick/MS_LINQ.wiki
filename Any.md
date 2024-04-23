@@ -10,13 +10,13 @@ any(@predicate)
 ## Parameters
 |Parameter|Expected Type|Details|
 |:-|:-:|:-|
-|predicate|`function(element: any): boolean`|Optional; a function to test each element for a condition.|
+|predicate|`function(element: any): boolean`|Optional; a function to test each element for a condition. Expects one argument for the list element to which the condition is being applied. Note that no explicit return value in a passed function will equate to returning `null`. While this may not be the expected behavior if the return statement is forgotten on accident, it will not break the function since `null` is considered falsy.|
 
 ## Returns
 `true (1)` if the list is not empty or at least one element satisfies the condition in the predicate; otherwise, `false (0)`.
 
 ## Exceptions
-- `predicate` is not a function reference
+- `predicate` is not null and not a function reference
 
 ## Examples
 This is a basic example testing if the list is empty or if any elements are greater than 4.
@@ -24,15 +24,18 @@ This is a basic example testing if the list is empty or if any elements are grea
 f = function(el)
   return el > 4
 end function
+print("Is the list empty?")
 print([].any())
 print(range(1, 4).any())
-// Are any elements greater than 4
+print("Are any elements greater than 4?")
 print(range(1, 4).any(@f))
 print(range(1, 5).any(@f))
 ```
 ```
+Is the list empty?
 0
 1
+Are any elements greater than 4?
 0
 1
 ```
