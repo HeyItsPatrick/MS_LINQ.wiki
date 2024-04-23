@@ -1,4 +1,4 @@
-## Defintion & Remarks
+## Definition & Remarks
 Determines whether any element exists in the list or satisfies a condition.
 
 ## Prototypes
