@@ -12,7 +12,7 @@
 ## Definition & Remarks
 Produces a list which represents the elements which appear in the source list and not in the passed list.
 
-Other Set functions: [distinct](Distinct), [distinct by](Distinct-By), [except](Except), [except by](Except-By), [intersect](Intersect), [intersect by](Intersect-By), [union](Union), [union by](Union-By)
+Other Set functions: [distinct](Distinct), [distinct by](Distinct-By), [except by](Except-By), [intersect](Intersect), [intersect by](Intersect-By), [union](Union), [union by](Union-By)
 
 ## Prototypes
 ```lua
