@@ -12,7 +12,7 @@ distinct(@comparer)
 ## Parameters
 |Parameter|Expected Type|Details|
 |:-|:-:|:-|
-|comparer|`function(a: any, b: any): number`|Optional; function used to compare elements in the source list to determine equality. For more information, see the wiki page about [[comparer functions|Comparer Functions]]|
+|comparer|`function(a: any, b: any): number`|Optional; function used to compare elements in the source list to determine equality. For more information, see the wiki page about [comparer functions](Comparer-Functions)|
 
 ## Returns
 `list` of `any` representing all unique values in the source list
