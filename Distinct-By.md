@@ -1,7 +1,7 @@
 ## Definition & Remarks
 Returns the distinct elements from the list according to the passed key selector function. 
 
-Other Set functions: [distinct](Distinct), [except](Except), [except by](Except-By), [intersect](Intersect), [intersect by](Intersect-By), [union](Union), [union by](Union-By)
+Other Set functions: [distinct](Distinct), [except](Except), [except_by](Except-By), [intersect](Intersect), [intersect_by](Intersect-By), [union](Union), [union_by](Union-By)
 
 ## Prototypes
 ```lua
