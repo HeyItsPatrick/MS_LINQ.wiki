@@ -13,7 +13,7 @@ aggregate(@func, seed, @result_selector)
 |:-|:-:|:-|
 |func|`function(accumulator: any, element: any): any`|Required; the accumulator function to be invoked on each element. Expected to take two parameters for the accumulator value and list element, respectively.|
 |seed|`any`|Optional; the initial accumulator value. Initial value will be `null` if no explicit value is passed.|
-|result_selector|`type`|Optional; a function to transform the final accumulator value into a desired result value. Expects one parameter which is the accumulator value after interating through the entire source list. Default argument value is `null`, in which case no transformation is applied to the result.|
+|result_selector|`function(value: any): any`|Optional; a function to transform the final accumulator value into a desired result value. Expects one parameter which is the accumulator value after interating through the entire source list. Default argument value is `null`, in which case no transformation is applied to the result.|
 
 ## Returns
 `Any`
