@@ -67,7 +67,7 @@ default_comparer = function(a, b)
   if a == b then return 0
   return 1
 end function
-list.except = function(second = null, comparer = null)
+list.except = function(second = [], comparer = null)
   if typeof(@second) != "list" then
     print("LINQ error: Invalid argument, `second` must be a list")
     [][0]
@@ -80,12 +80,20 @@ list.except = function(second = null, comparer = null)
   result = []
   for el in self
     found_similar = false
-    for res_el in result + second
+    for res_el in result
       if comparer(@res_el, @el) == 0 then
         found_similar = true
         break
       end if
     end for
+    if not found_similar then
+      for sec_el in second
+        if comparer(@sec_el, @el) == 0 then
+          found_similar = true
+          break
+        end if
+      end for
+    end if
     if not found_similar then result.push(@el)
   end for
   return result
