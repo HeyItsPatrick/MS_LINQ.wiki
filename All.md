@@ -51,7 +51,7 @@ print(pets.all(@f))
 ```
 0
 ```
-Using the classes defined in the previous example, we can even chain this with [[Where|Aggregate]] and [Select]() calls to find all the owners who have pets older than 5.
+Using the classes defined in the previous example, we can even chain this with [[Where|Where]] and [[Select|Select]] calls to find all the owners who have pets older than 5.
 ```lua
 Person = {}
 Person.New = function(n, pets)
