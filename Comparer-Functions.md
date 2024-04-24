@@ -12,8 +12,8 @@ While returning something besides one of these three values will rarely, if ever
 If a LINQ function takes a comparer function as a parameter and no comparer function reference is passed, then the default comparer function is used:
 ```lua
 default_comparer = function(a, b)
-  if a < b then return -1
-  if a == b then return 0
+  if @a < @b then return -1
+  if @a == @b then return 0
   return 1
 end function
 ```
