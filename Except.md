@@ -57,7 +57,7 @@ default_comparer = function(a, b)
   return 1
 end function
 list.except = function(second = [], comparer = null)
-  if second == null then second = []
+  if @second == null then second = []
   if not @second isa list then
     print("LINQ error: Invalid argument, `second` must be a list")
     [][0]
