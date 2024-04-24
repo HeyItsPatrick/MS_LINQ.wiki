@@ -35,7 +35,7 @@ end for
 ## Source
 ```lua
 list.chunk = function(sz = 1)
-  if typeof(@sz) != "number" then
+  if not @sz isa number then
     print("LINQ error: Invalid argument, `size` must be a number")
     [][0]
   end if
