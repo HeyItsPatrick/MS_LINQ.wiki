@@ -35,7 +35,7 @@ print(["apple", "mango", "orange", "passionfruit", "grape"].average(@f))
 ## Source
 ```lua
 list.average = function(selector = null)
-  if @selector != null and typeof(@selector) != "function" then
+  if @selector != null and not @selector isa funcRef then
     print("LINQ error: Invalid argument, `selector` must be a function reference")
     [][0]
   end if
