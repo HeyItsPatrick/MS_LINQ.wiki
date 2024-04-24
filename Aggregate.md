@@ -75,15 +75,15 @@ entooxi
 ## Source
 ```lua
 list.aggregate = function(func = null, seed = null, result_selector = null)
-  if typeof(@func) != "function" then
+  if not @func isa funcRef then
     print("LINQ error: Invalid argument, `func` must be a function reference")
     [][0]
   end if
-  if @seed != null and typeof(@seed) == "function" then
+  if @seed != null and @seed isa funcRef then
     print("LINQ error: Invalid argument, `seed` cannot be a function reference")
     [][0]
   end if
-  if @result_selector != null and typeof(@result_selector) != "function" then
+  if @result_selector != null and not @result_selector isa funcRef then
     print("LINQ error: Invalid argument, `result selector` must be a function reference")
     [][0]
   end if
