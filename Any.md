@@ -43,7 +43,7 @@ Are any elements greater than 4?
 ## Source
 ```lua
 list.any = function(predicate = null)
-  if @predicate != null and typeof(@predicate) != "function" then
+  if @predicate != null and not @predicate isa funcRef then
     print("LINQ error: Invalid argument, `predicate` must be a function reference")
     [][0]
   end if
