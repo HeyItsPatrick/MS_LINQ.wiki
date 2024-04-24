@@ -69,20 +69,21 @@ Stephens, Ned
 ## Source
 ```lua
 default_comparer = function(a, b)
-  if a < b then return -1
-  if a == b then return 0
+  if @a < @b then return -1
+  if @a == @b then return 0
   return 1
 end function
 list.except_by = function(second = [], key_selector = null, comparer = null)
-  if typeof(@second) != "list" then
+  if @second == null then second = []
+  if not @second isa list then
     print("LINQ error: Invalid argument, `second` must be a list")
     [][0]
   end if
-  if typeof(@key_selector) != "function" then
-    print("LINQ error: Invalid argument, `key_selector` must be a function")
+  if not @key_selector isa funcRef then
+    print("LINQ error: Invalid argument, `key_selector` must be a function reference")
     [][0]
   end if
-  if @comparer != null and typeof(@comparer) != "function" then
+  if @comparer != null and not @comparer isa funcRef then
     print("LINQ error: Invalid argument, `comparer` must be a function reference")
     [][0]
   end if
@@ -98,7 +99,7 @@ list.except_by = function(second = [], key_selector = null, comparer = null)
     end for
     if not found_similar then
       for sec_el in second
-        if comparer(sec_el, key_selector(@el)) == 0 then
+        if comparer(@sec_el, key_selector(@el)) == 0 then
           found_similar = true
           break
         end if
