@@ -87,7 +87,7 @@ Antebi
 ## Source
 ```lua
 list.all = function(predicate = null)
-  if typeof(@predicate) != "function" then
+  if not @predicate isa funcRef then
     print("LINQ error: Invalid argument, `predicate` must be a function reference")
     [][0]
   end if
