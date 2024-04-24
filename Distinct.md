@@ -52,12 +52,12 @@ lemon 12
 ## Source
 ```lua
 default_comparer = function(a, b)
-  if a < b then return -1
-  if a == b then return 0
+  if @a < @b then return -1
+  if @a == @b then return 0
   return 1
 end function
 list.distinct = function(comparer = null)
-  if @comparer != null and typeof(@comparer) != "function" then
+  if @comparer != null and not @comparer isa funcRef then
     print("LINQ error: Invalid argument, `comparer` must be a function reference")
     [][0]
   end if
